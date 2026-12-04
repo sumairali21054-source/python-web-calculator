@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python web calculator</title>
+</head>
+<body>
+  <h1>Sumair's Python web calculator</h1>
+  <form method="post">
+    <label for="num1">First Number:</label>
+    <input type="number" id="num1" name="num1" step="any">
+    <br><br>
+    <label for="num2">Second Number:</label>
+    <input type="number" id="num2" name="num2" step="any">
+    <br><br>
+    <label for="operator">Operator:</label>
+    <select id="operator" name="operator">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+    <br><br>
+    <input type="submit" value="Calculate">
+  </form>
+  {% if result is not none %}
+    <h2>Result: {{ result }}</h2>
+  {% endif %}
+</body>
+</html>
