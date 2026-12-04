@@ -27,5 +27,8 @@
   {% if result is not none %}
     <h2>Result: {{ result }}</h2>
   {% endif %}
+  {% if error %}
+    <h3 style="color: red;">Error: {{ error }}</h3>
+  {% endif %}
 </body>
 </html>
